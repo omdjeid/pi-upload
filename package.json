@@ -1,0 +1,13 @@
+{
+  "name": "pi-file-upload",
+  "version": "0.1.0",
+  "description": "Attach local images/files to Pi from an in-chat /upload command.",
+  "type": "module",
+  "keywords": ["pi-package", "upload", "attach", "image"],
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  }
+}
